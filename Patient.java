@@ -1,3 +1,4 @@
+660610850 สรัล เเก้วเต็ม
 public class Patient {
     private int id;
     private String name;
